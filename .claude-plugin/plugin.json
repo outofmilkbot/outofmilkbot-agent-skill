@@ -1,0 +1,13 @@
+{
+  "name": "outofmilkbot",
+  "version": "1.0.0",
+  "description": "Set, list, move and delete Telegram reminders through @outofmilkbot from Claude Code or any SKILL.md agent.",
+  "author": {
+    "name": "erfnzdeh",
+    "email": "erfnzdeh@gmail.com"
+  },
+  "homepage": "https://github.com/outofmilkbot/outofmilkbot-agent-skill",
+  "repository": "https://github.com/outofmilkbot/outofmilkbot-agent-skill",
+  "license": "MIT",
+  "keywords": ["telegram", "reminders", "outofmilkbot", "productivity"]
+}

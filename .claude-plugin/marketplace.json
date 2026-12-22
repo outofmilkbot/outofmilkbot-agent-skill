@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "outofmilkbot-agent-skill",
+  "owner": {
+    "name": "erfnzdeh",
+    "email": "erfnzdeh@gmail.com"
+  },
+  "metadata": {
+    "description": "Telegram reminders through @outofmilkbot, for Claude Code and other SKILL.md agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "outofmilkbot",
+      "source": "./",
+      "description": "Set, list, move and delete Telegram reminders through @outofmilkbot.",
+      "version": "1.0.0"
+    }
+  ]
+}
