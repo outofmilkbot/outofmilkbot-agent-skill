@@ -1,11 +1,13 @@
 ---
-name: outofmilkbot
+name: reminder
 description: Set, list, move, snooze and delete Telegram reminders through @outofmilkbot, in the user's own chat or a group's. Use when the user says "remind me", "set a reminder", "don't let me forget", "ping me", asks what reminders they have, or wants to move or cancel one, and when a deadline, meeting or follow-up comes up in the work that they'd want a nudge for. Reminders arrive in Telegram at their time, with snooze buttons.
 ---
 
 # Reminders through @outofmilkbot
 
 [@outofmilkbot](https://t.me/outofmilkbot) is a Telegram reminder bot that reads plain sentences in English and Persian. Each chat with it can have a private URL; this skill uses that URL to manage the chat's reminders.
+
+Called as `/reminder` with a request after it, do that request. Called alone, list the upcoming reminders.
 
 ## The URL
 

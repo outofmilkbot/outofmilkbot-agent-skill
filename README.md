@@ -8,6 +8,8 @@ An [Agent Skill](https://agentskills.io) that lets Claude Code, or any agent tha
 
 Tell your agent "remind me to check the deploy at 6" or "what reminders do I have this week", and the reminder shows up in Telegram with snooze buttons. The agent sends your own words, so the bot reads them with your time zone and settings, the same as a message you'd send it.
 
+In Claude Code you can also call it by name: `/reminder call mom tomorrow at 5pm`, or `/reminder` alone to list what's coming up. Installed as a plugin, it's `/outofmilkbot:reminder`.
+
 ## Install
 
 ```bash
@@ -25,7 +27,7 @@ npx skills add outofmilkbot/outofmilkbot-agent-skill
 
 ```bash
 git clone https://github.com/outofmilkbot/outofmilkbot-agent-skill.git ~/.local/share/outofmilkbot-agent-skill
-mkdir -p ~/.claude/skills && ln -s ~/.local/share/outofmilkbot-agent-skill/skills/outofmilkbot ~/.claude/skills/outofmilkbot
+mkdir -p ~/.claude/skills && ln -s ~/.local/share/outofmilkbot-agent-skill/skills/reminder ~/.claude/skills/reminder
 ```
 
 `git -C ~/.local/share/outofmilkbot-agent-skill pull` updates it.
@@ -54,7 +56,7 @@ For a group, an admin sends `/api` in the group, continues in private chat, and 
 
 ## What's in here
 
-- `skills/outofmilkbot/SKILL.md`: the skill, with the whole API (create, list, change, snooze, delete, errors).
+- `skills/reminder/SKILL.md`: the skill, with the whole API (create, list, change, snooze, delete, errors).
 - `.claude-plugin/`: the Claude Code plugin and marketplace manifests.
 
 ## License
