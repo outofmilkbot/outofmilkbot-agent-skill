@@ -10,6 +10,8 @@ Tell your agent "remind me to check the deploy at 6" or "what reminders do I hav
 
 In Claude Code you can also call it by name: `/reminder call mom tomorrow at 5pm`, or `/reminder` alone to list what's coming up.
 
+Ask for a random time ("remind me to stretch at a random time tomorrow", "3 random times a day") and the bot picks one without telling you or the agent: both only see the range.
+
 ## Install
 
 ```bash
